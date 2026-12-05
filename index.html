@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Himanshu Pewal — AI/ML Engineer</title>
+<style>
+:root{--bg:#f6f7f9;--panel:#fff;--text:#14171c;--muted:#5c6573;--line:#e0e3e9;--a:#0d8f80;--b:#5b4bdb;--glow:rgba(13,143,128,.12);
+--mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,monospace;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0c10;--panel:#11141a;--text:#e7e9ee;--muted:#8b93a1;--line:#212733;--a:#5eead4;--b:#a78bfa;--glow:rgba(94,234,212,.10)}}
+:root[data-theme="dark"]{--bg:#0a0c10;--panel:#11141a;--text:#e7e9ee;--muted:#8b93a1;--line:#212733;--a:#5eead4;--b:#a78bfa;--glow:rgba(94,234,212,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+background-image:radial-gradient(60% 40% at 50% 0%,var(--glow),transparent),linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+background-size:auto,44px 44px,44px 44px;background-position:0 0,-1px -1px,-1px -1px;background-repeat:no-repeat,repeat,repeat;background-attachment:scroll}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:880px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:54px;font:13px var(--mono)}
+nav b{color:var(--a)}nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;color:var(--muted)}nav ul a:hover{color:var(--a)}
+.hero{padding:84px 0 40px}
+.status{display:inline-flex;align-items:center;gap:8px;font:12.5px var(--mono);color:var(--muted);border:1px solid var(--line);background:var(--panel);padding:5px 13px;border-radius:99px}
+.status i{width:8px;height:8px;border-radius:50%;background:var(--a);box-shadow:0 0 10px var(--a);animation:p 2s infinite}@keyframes p{50%{opacity:.35}}
+h1{font-size:clamp(36px,6.4vw,64px);line-height:1.05;letter-spacing:-.04em;margin:22px 0 16px}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:18px;color:var(--muted);max-width:600px;margin:0 0 26px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;font:13px var(--mono)}
+.btn{padding:10px 18px;border-radius:9px;border:1px solid var(--line);background:var(--panel)}
+.btn.p{background:var(--a);border-color:var(--a);color:var(--bg);font-weight:600}.btn:hover{transform:translateY(-1px)}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-top:44px}
+.m{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:14px 16px}
+.m b{display:block;font:600 26px var(--mono);color:var(--a);letter-spacing:-.02em}.m span{font-size:12.5px;color:var(--muted)}
+section{padding:54px 0 6px}
+h2{font:600 13px var(--mono);color:var(--a);margin:0 0 20px;letter-spacing:.04em}h2::before{content:"## ";color:var(--muted)}
+.proj{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:24px;margin-bottom:16px;transition:border-color .2s}
+.proj:hover{border-color:var(--a)}
+.proj h3{margin:0 0 6px;font-size:20px;letter-spacing:-.02em}.proj p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
+pre{margin:0 0 14px;background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:13px 15px;overflow-x:auto;font:12.5px/1.65 var(--mono);color:var(--muted)}
+pre b{color:var(--a);font-weight:400}pre i{color:var(--b);font-style:normal}
+.res{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.res span{font:12px var(--mono);color:var(--a);border:1px solid color-mix(in srgb,var(--a) 35%,transparent);padding:2px 9px;border-radius:6px}
+.stack{font:12px var(--mono);color:var(--muted)}
+.cols{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.sk{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:18px}
+.sk h4{margin:0 0 10px;font:600 12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.sk p{margin:0;font:13.5px/1.9 var(--mono)}.sk span{display:inline-block;margin-right:12px}
+.about p{color:var(--muted);max-width:640px;margin:0 0 12px}
+.exp header{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline;margin-bottom:12px}
+.exp h3{margin:0}.co{color:var(--a);font:13px var(--mono);margin-top:2px}.when{font:12.5px var(--mono);color:var(--muted)}
+.exp ul{margin:0 0 14px;padding-left:18px;color:var(--muted);font-size:15.5px}.exp li{margin-bottom:8px}.exp li b{color:var(--text);font-weight:600}
+.two{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.two .proj{margin:0}
+.tl{position:relative;padding-left:26px;border-left:2px solid var(--line);margin-left:7px}
+.tl::before{content:"";position:absolute;left:-8px;top:7px;width:14px;height:14px;border-radius:50%;background:var(--a);box-shadow:0 0 0 4px var(--bg),0 0 16px var(--a)}
+.tl h3{margin:0;font-size:22px;letter-spacing:-.02em}.tl .co{color:var(--a);font:13px var(--mono);margin:3px 0 12px}.tl .co span{color:var(--muted)}
+.tl>p{margin:0;color:var(--muted);max-width:620px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:18px 0}
+.flow span{font:12px var(--mono);border:1px solid var(--line);background:var(--panel);padding:6px 11px;border-radius:8px}
+.flow i{color:var(--a);font-style:normal;font:13px var(--mono)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.tile{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:18px;transition:border-color .2s,transform .2s}.tile:hover{border-color:var(--a);transform:translateY(-2px)}
+.tile b,.hm b{display:block;font:700 34px/1.1 var(--mono);letter-spacing:-.03em;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tile strong{display:block;font-size:14.5px;margin:6px 0 4px}.tile span{font-size:13px;color:var(--muted)}
+.case{display:grid;grid-template-columns:190px 1fr;border:1px solid var(--line);background:var(--panel);border-radius:16px;overflow:hidden;margin-bottom:16px;transition:border-color .2s}.case:hover{border-color:var(--a)}
+.hm{padding:26px 20px;border-right:1px solid var(--line);background:linear-gradient(160deg,var(--glow),transparent)}
+.hm b{font-size:38px}.hm span{display:block;font-size:13px;color:var(--muted);margin-top:6px}
+.cb{padding:24px}.cb h3{margin:4px 0 8px;font-size:21px;letter-spacing:-.02em}.cb p{margin:0 0 14px;color:var(--muted);font-size:15.5px}
+@media(max-width:640px){.case{grid-template-columns:1fr}.hm{border-right:0;border-bottom:1px solid var(--line)}}
+.kick{font:11.5px var(--mono);color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.vs{margin:14px 0 16px;display:grid;gap:7px}.vs div{display:flex;align-items:center;gap:10px;font:12px var(--mono);color:var(--muted)}
+.vs em{font-style:normal;width:84px;flex:none}.vs u{flex:1;height:10px;border-radius:5px;background:var(--line);text-decoration:none;overflow:hidden}.vs u i{display:block;height:100%;border-radius:5px;background:var(--muted);opacity:.5}.vs u i.on{background:linear-gradient(90deg,var(--a),var(--b));opacity:1}.vs strong{width:70px;flex:none;text-align:right;color:var(--text);font-weight:600}
+.mini{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.mini span{font:12px var(--mono);color:var(--muted);border:1px solid var(--line);padding:2px 9px;border-radius:6px}
+.ab{display:grid;grid-template-columns:1.45fr 1fr;gap:28px;align-items:start}@media(max-width:760px){.ab{grid-template-columns:1fr}}
+.ab h3.lead{font-size:clamp(24px,3.6vw,34px);line-height:1.15;letter-spacing:-.03em;margin:0 0 16px}.ab h3.lead em{font-style:normal;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ab p{color:var(--muted);margin:0 0 14px}.ab p b{color:var(--text);font-weight:600}
+.gl{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:6px 20px}
+.gl div{padding:14px 0;border-bottom:1px solid var(--line)}.gl div:last-child{border:0}
+.gl small{display:block;font:11px var(--mono);letter-spacing:.1em;color:var(--a);text-transform:uppercase;margin-bottom:3px}.gl span{font-size:14.5px}.gl span em{font-style:normal;color:var(--muted)}
+.why{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:30px}
+.wy{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:20px;transition:border-color .2s,transform .2s}.wy:hover{border-color:var(--a);transform:translateY(-2px)}
+.wy i{font:600 12px var(--mono);color:var(--a);font-style:normal}.wy h4{margin:6px 0 8px;font-size:17px;letter-spacing:-.01em}.wy p{margin:0;font-size:14.5px;color:var(--muted)}
+.cta{margin-top:26px;border:1px solid color-mix(in srgb,var(--a) 40%,var(--line));background:linear-gradient(120deg,var(--glow),transparent);border-radius:16px;padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.cta p{margin:0;color:var(--text);font-size:16.5px;max-width:560px}
+footer{margin-top:60px;border-top:1px solid var(--line);padding:26px 0 40px;font:12.5px var(--mono);color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>~/himanshu</b>
+<ul><li><a href="#experience">experience</a></li><li><a href="#work">work</a></li><li><a href="#side">side projects</a></li><li><a href="#stack">stack</a></li><li><a href="#about">about</a></li><li><a href="#contact">contact</a></li></ul></div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="status"><i></i>open to AI/ML engineering roles</span>
+  <h1>Statistician by training. I make LLMs <em>measurably</em> better.</h1>
+  <p class="lede">AI/ML engineer with an MSc in Statistics &amp; Computing. I build RAG pipelines, fine-tune open models and speed up inference, and I only trust what I can measure.</p>
+  <div class="btns"><a class="btn p" href="#work">see my work</a><a class="btn" href="#contact">get in touch</a></div>
+  <div class="metrics">
+    <div class="m"><b>0.967</b><span>MRR, agentic RAG</span></div>
+    <div class="m"><b>~680x</b><span>Redis cache speedup</span></div>
+    <div class="m"><b>0.57%</b><span>params trained (QLoRA)</span></div>
+    <div class="m"><b>~19.9k</b><span>products indexed</span></div>
+  </div>
+</div></header>
+
+<section id="experience"><div class="wrap">
+  <h2>experience</h2>
+  <div class="tl">
+    <h3>AI/ML Engineer Intern</h3>
+    <div class="co">MythoQuantum Explorers <span>· Nov 2025 – Jun 2026</span></div>
+    <p>I built the retrieval stack of a production RAG system, from raw documents to answers people can trust. Four changes moved the numbers.</p>
+    <div class="flow"><span>PDFs · CSVs · text</span><i>→</i><span>embeddings in Pinecone</span><i>→</i><span>BM25 re-rank</span><i>→</i><span>LLM + KV cache</span></div>
+    <div class="tiles">
+      <div class="tile"><b>-40%</b><strong>hallucination rate</strong><span>LlamaIndex + Pinecone pipeline, designed with stakeholders.</span></div>
+      <div class="tile"><b>+35%</b><strong>retrieval accuracy</strong><span>BM25 re-ranking on top of the stored embeddings.</span></div>
+      <div class="tile"><b>-100ms</b><strong>response time</strong><span>Leaner prompts and embedding workflows.</span></div>
+      <div class="tile"><b>-30%</b><strong>inference latency</strong><span>Up to, on overlapping queries, by reusing KV cache for repeated context.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>selected work</h2>
+
+  <article class="case">
+    <div class="hm"><b>0.967</b><span>MRR on ~19.9k products, Hit Rate 100%</span></div>
+    <div class="cb">
+      <div class="kick">Retrieval · Agentic RAG</div>
+      <h3>Product search that finds, merges, then picks</h3>
+      <p>It looks for candidates two ways (keywords and meaning), merges the rankings, and lets a cross-encoder choose the best. Redis remembers answers, so a repeat question comes back about 680x faster.</p>
+      <div class="flow"><span>Redis</span><i>→</i><span>BM25 + Qdrant</span><i>→</i><span>RRF merge</span><i>→</i><span>cross-encoder</span><i>→</i><span>Groq LLM</span></div>
+      <div class="stack">Flipkart catalog · PostgreSQL · Qdrant · Redis · Groq</div>
+    </div>
+  </article>
+
+  <article class="case">
+    <div class="hm"><b>0.57%</b><span>of the weights trained, 40M of 7B</span></div>
+    <div class="cb">
+      <div class="kick">Fine-tuning · LLM</div>
+      <h3>Bug Explainer: a 7B model that explains your error</h3>
+      <p>Paste an error, get the cause and a fix. I fine-tuned Mistral-7B with 4-bit QLoRA on 400+ Stack Overflow pairs in Python, JavaScript, Java and C++, and built every step myself: scraping, prompting, training and evaluation.</p>
+      <div class="vs">
+        <div><em>GPU memory</em><u><i style="width:100%"></i></u><strong>14GB</strong></div>
+        <div><em>with QLoRA</em><u><i class="on" style="width:34%"></i></u><strong>&lt;5GB</strong></div>
+        <div><em>ROUGE-1</em><u><i class="on" style="width:43%"></i></u><strong>43%</strong></div>
+        <div><em>ROUGE-L</em><u><i class="on" style="width:36%"></i></u><strong>36%</strong></div>
+      </div>
+      <div class="stack">PyTorch · Mistral-7B · QLoRA · PEFT · TRL</div>
+    </div>
+  </article>
+</div></section>
+
+<section id="side"><div class="wrap">
+  <h2>side projects</h2>
+  <article class="case">
+    <div class="hm"><b>-20%</b><span>false negatives, F1 up 14%</span></div>
+    <div class="cb">
+      <div class="kick">Classical ML · Imbalanced data</div>
+      <h3>Catching rare fraud in 100K+ transactions</h3>
+      <p>Fraud is rare, so a lazy model can score well by calling everything legit. I rebalanced the training data with SMOTE, compared logistic regression with a decision tree, then tuned hyperparameters and the decision threshold.</p>
+      <div class="mini"><span>81% accuracy</span><span>F1 +14%</span><span>fewer missed frauds</span></div>
+      <div class="stack">Python · Logistic Regression · Decision Tree · SMOTE</div>
+    </div>
+  </article>
+  <article class="case">
+    <div class="hm"><b>CNN</b><span>Fashion MNIST</span></div>
+    <div class="cb">
+      <div class="kick">Deep learning · Fundamentals</div>
+      <h3>A CNN built the clean way</h3>
+      <p>Custom Dataset subclass and modular training code in PyTorch, structured so it is easy to extend.</p>
+      <div class="stack">PyTorch</div>
+    </div>
+  </article>
+</div></section>
+
+<section id="stack"><div class="wrap">
+  <h2>stack</h2>
+  <div class="cols">
+    <div class="sk"><h4>LLM / RAG</h4><p><span>LlamaIndex</span><span>LangChain</span><span>LangGraph</span><span>Qdrant</span><span>Pinecone</span></p></div>
+    <div class="sk"><h4>Languages &amp; ML</h4><p><span>Python</span><span>SQL</span><span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>Scikit-learn</span></p></div>
+    <div class="sk"><h4>Fine-tuning</h4><p><span>QLoRA</span><span>LoRA</span><span>PEFT</span></p></div>
+    <div class="sk"><h4>Serving</h4><p><span>FastAPI</span><span>Docker</span><span>Redis</span></p></div>
+    <div class="sk"><h4>Statistics</h4><p><span>SAS</span><span>CDISC</span><span>ADaM/SDTM</span><span>Survival analysis</span><span>Kaplan-Meier</span><span>Cox PH</span></p></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>about</h2>
+  <div class="ab">
+    <div>
+      <h3 class="lead">I started with numbers, not neural nets. <em>That’s why my models come with proof.</em></h3>
+      <p>A degree in mathematics and statistics, then an MSc in Statistics and Computing at BHU, taught me to ask one question before anything else: <b>how do we know it works?</b></p>
+      <p>That question shapes everything I build. At MythoQuantum I cut a RAG system’s hallucination rate by <b>40%</b> and shaved latency with KV cache reuse. In my own projects I fine-tune a 7B model inside <b>5GB of GPU memory</b> and test retrieval with real metrics, not vibes.</p>
+      <p>Off the keyboard, I’m a hockey player with <b>Gold, Silver and Bronze medals</b> from a national tournament. I was Sports Captain at school and a BHU sports representative, where I organized inter-university events and managed teams of 15+ athletes. I know how to work with people, not just code.</p>
+    </div>
+    <aside class="gl">
+      <div><small>Education</small><span>MSc Statistics &amp; Computing, BHU<br>BSc Mathematics &amp; Statistics, Lucknow</span></div>
+      <div><small>Experience</small><span>AI/ML Engineer Intern, MythoQuantum Explorers <em>· Nov 2025 – Jun 2026</em></span></div>
+      <div><small>I work on</small><span>RAG pipelines · LLM fine-tuning · inference optimization</span></div>
+      <div><small>Looking for</small><span>AI/ML engineering roles. Open to biostatistics too.</span></div>
+    </aside>
+  </div>
+
+  <div class="why">
+    <div class="wy"><i>01</i><h4>I measure before I claim</h4><p>MRR, Hit Rate, ROUGE, F1. Every project here has numbers behind it, and I’ll tell you where a number stops meaning something.</p></div>
+    <div class="wy"><i>02</i><h4>I make things faster and cheaper</h4><p>-100ms response time, up to -30% inference latency, a ~680x cache speedup, 14GB of GPU memory down to under 5GB.</p></div>
+    <div class="wy"><i>03</i><h4>I work well with people</h4><p>I built the internship RAG pipeline together with stakeholders, and I’ve led teams of 15+ on and off the pitch.</p></div>
+  </div>
+
+  <div class="cta">
+    <p>If you’re hiring for AI/ML and care about systems that are evaluated properly, I’d love to talk.</p>
+    <div class="btns"><a class="btn p" href="#contact">get in touch</a></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>contact</h2>
+  <div class="btns"><a class="btn p" href="mailto:himanshupewal101@gmail.com">himanshupewal101@gmail.com</a><a class="btn" href="https://github.com/your-username">github</a><a class="btn" href="https://linkedin.com/in/your-username">linkedin</a></div>
+  <footer><span>© 2026 Himanshu Pewal</span><span>built by hand, shipped as one file</span></footer>
+</div></section>
+</body>
+</html>
